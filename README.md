@@ -19,6 +19,7 @@ Welcome to the exciting world of AI-driven content creation! This repository is 
 - **[GPT-4](https://www.openai.com/gpt-4/)**: The latest iteration of OpenAI's generative pre-trained transformer, ideal for generating coherent and contextually relevant text.
 - **[QuillBot](https://quillbot.com/)**: A state-of-the-art paraphrasing tool to rephrase and enhance any sentence, paragraph, or article.
 - **[Grammarly AI](https://www.grammarly.com/)**: A tool for grammatical correction, style improvement, and plagiarism detection.
+- **[Humanize-Text](https://github.com/lynote-ai/humanize-text)**: Open-source AI text humanizer with a multilingual rewriting pipeline for making AI-generated drafts sound more natural.
 
 ## Image Generation Tools
 - **[DALL-E 2](https://openai.com/dall-e-2/)**: OpenAI's remarkable AI for generating images from textual descriptions.
