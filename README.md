@@ -28,6 +28,7 @@ Welcome to the exciting world of AI-driven content creation! This repository is 
 ## Video Creation Tools
 - **[RunwayML](https://runwayml.com/)**: A powerful, easy-to-use tool for creators to experiment with machine learning models in video production.
 - **[Synthesia](https://www.synthesia.io/)**: Create AI-generated videos from text in minutes.
+- **[videos.social](https://videos.social/?utm_source=adaboese-awesome-content-generation&utm_medium=directory&utm_campaign=listing-wave-d)**: Turns blogs, PDFs, and prompts into editable faceless videos.
 - **[Deepfake Software](https://www.deepfakesoftware.org/)**: Tools for realistic face swapping and animation in videos.
 
 ## Audio Synthesis Tools
